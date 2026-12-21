@@ -5,6 +5,8 @@ export type IconName =
   | "layers"
   | "wave"
   | "spark"
+  | "cube"
+  | "compass"
   | "arrow-up-right"
   | "arrow-down"
   | "arrow-right"
@@ -47,6 +49,19 @@ const paths: Record<IconName, React.ReactNode> = {
       <path d="M12 3.5c.6 4.6 3.9 7.9 8.5 8.5-4.6.6-7.9 3.9-8.5 8.5-.6-4.6-3.9-7.9-8.5-8.5 4.6-.6 7.9-3.9 8.5-8.5Z" />
       <path d="M19 3v3" />
       <path d="M17.5 4.5h3" />
+    </>
+  ),
+  cube: (
+    <>
+      <path d="M12 3.5 4.5 7.5v9L12 20.5l7.5-4v-9L12 3.5Z" />
+      <path d="M4.5 7.5 12 11.5l7.5-4" />
+      <path d="M12 11.5v9" />
+    </>
+  ),
+  compass: (
+    <>
+      <circle cx="12" cy="12" r="8.5" />
+      <path d="m15.2 8.8-1.9 4.5-4.5 1.9 1.9-4.5 4.5-1.9Z" />
     </>
   ),
   "arrow-up-right": (

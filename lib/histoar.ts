@@ -26,7 +26,7 @@ export const histoar = {
   id: "histoar",
   number: "01",
   name: "HistoAR",
-  kicker: "Ekshibit 01 / 02 · WebAR",
+  kicker: "Ekshibit 01 / 03 · WebAR",
   lede: "Arsip prasejarah Indonesia yang bisa dipindai, diputar, dan didengar, langsung dari browser.",
   body: "Siswa mengarahkan kamera ke marker cetak, lalu model 3D fosil, alat batu, dan diorama kehidupan purba muncul di dunia nyata. Setiap model membawa narasi audio dan teks; setiap materi ditutup kuis. HistoAI menjawab pertanyaan, tetapi hanya dari isi HistoAR.",
   year: "2026",

@@ -77,7 +77,7 @@ console.log("desktop 1440x900");
   check(reveals.total === reveals.shown, `semua elemen reveal tampil (${reveals.shown}/${reveals.total})`);
 
   await page.locator("#histoar").scrollIntoViewIfNeeded();
-  const tabs = page.locator(".tab");
+  const tabs = page.locator("#histoar .tab");
   check((await tabs.count()) === 5, "5 tab galeri HistoAR");
   for (let i = 0; i < 5; i++) {
     const label = await tabs.nth(i).innerText();
@@ -85,7 +85,7 @@ console.log("desktop 1440x900");
     await page.waitForTimeout(120);
     const state = await page.evaluate(() => ({
       active: [...document.querySelectorAll("#histoar-panel img.is-active")].map((i) => i.currentSrc.split("/").pop()),
-      counter: document.querySelector(".browser-counter")?.textContent?.replace(/\s+/g, " ").trim(),
+      counter: document.querySelector("#histoar .browser-counter")?.textContent?.replace(/\s+/g, " ").trim(),
     }));
     check(state.active.length === 1 && state.counter?.startsWith(String(i + 1).padStart(2, "0")), `tab ${label}: ${state.active}`);
   }
@@ -117,6 +117,30 @@ console.log("desktop 1440x900");
   await page.locator("#histosky").scrollIntoViewIfNeeded();
   await page.waitForTimeout(300);
   check((await page.evaluate(() => document.querySelector(".nav a[aria-current]")?.textContent)) === "HisToSky", "status nav aktif mengikuti bagian");
+
+  await page.locator("#artester .showcase").scrollIntoViewIfNeeded();
+  const arTabs = page.locator("#artester .tab");
+  check((await arTabs.count()) === 6, "6 tab galeri AR x VR");
+  for (let i = 0; i < 6; i++) {
+    const label = await arTabs.nth(i).innerText();
+    await arTabs.nth(i).click();
+    await page.waitForTimeout(120);
+    const state = await page.evaluate(() => ({
+      active: [...document.querySelectorAll("#artester-panel img.is-active")].map((i) => i.currentSrc.split("/").pop()),
+      counter: document.querySelector("#artester .browser-counter")?.textContent?.replace(/\s+/g, " ").trim(),
+      pressed: document.querySelectorAll("#artester .tab[aria-pressed='true']").length,
+    }));
+    check(
+      state.active.length === 1 && state.pressed === 1 && state.counter?.startsWith(String(i + 1).padStart(2, "0")),
+      `tab AR x VR ${label}: ${state.active}`,
+    );
+  }
+  check((await page.locator("#artester .marker-item").count()) === 10, "10 marker pada koleksi AR x VR");
+  check((await page.locator("#artester .outro-actions a").count()) === 2, "tautan Live & Repo AR x VR tersedia");
+
+  await page.locator("#artester .outro").scrollIntoViewIfNeeded();
+  await page.waitForTimeout(300);
+  check((await page.evaluate(() => document.querySelector(".nav a[aria-current]")?.textContent)) === "AR x VR", "status nav aktif AR x VR");
   check(await noOverflow(), "tidak ada overflow horizontal setelah interaksi");
   check(errs.length === 0, "tanpa error konsol / permintaan gagal" + (errs.length ? ": " + errs.join(" | ") : ""));
   await ctx.close();
@@ -174,6 +198,25 @@ console.log("ponsel 390x844");
     return { inView: btn.left >= list.left - 2 && btn.right <= list.right + 2, scrollLeft: document.querySelector(".stage-list").scrollLeft };
   });
   check(chip.inView && chip.scrollLeft > 0, "chip tahap aktif otomatis tergulir ke tengah");
+  await page.locator("#artester .showcase").scrollIntoViewIfNeeded();
+  await page.waitForTimeout(400);
+  const arFrame = await page.evaluate(() => {
+    const r = document.querySelector("#artester .browser").getBoundingClientRect();
+    return { left: Math.round(r.left), right: Math.round(r.right), iw: window.innerWidth };
+  });
+  check(arFrame.left >= 0 && arFrame.right <= arFrame.iw, `bingkai AR x VR muat di layar (${arFrame.left}..${arFrame.right})`);
+  const arTabStrip = await page.evaluate(() => {
+    const el = document.querySelector("#artester .tabs");
+    return { scroll: el.scrollWidth, client: el.clientWidth };
+  });
+  check(arTabStrip.scroll <= arTabStrip.client + 1, `6 tab AR x VR membungkus tanpa tersembunyi (${arTabStrip.scroll}/${arTabStrip.client})`);
+  await page.locator("#artester .tab").nth(5).click();
+  await page.waitForTimeout(300);
+  const arActive = await page.evaluate(() => ({
+    active: [...document.querySelectorAll("#artester-panel img.is-active")].map((i) => i.currentSrc.split("/").pop()),
+    counter: document.querySelector("#artester .browser-counter")?.textContent?.replace(/\s+/g, " ").trim(),
+  }));
+  check(arActive.active[0] === "tour-prambanan.webp" && arActive.counter === "06 / 06", `tab Prambanan di ponsel: ${arActive.active}`);
   check(errs.length === 0, "tanpa error" + (errs.length ? ": " + errs.join(" | ") : ""));
   await ctx.close();
 }

@@ -2,7 +2,7 @@ import Image from "next/image";
 import { Icon } from "@/components/icons";
 import { site } from "@/lib/site";
 
-const [platePrimary, plateSecondary] = site.hero.plates;
+const [platePrimary, plateSecondary, plateTertiary] = site.hero.plates;
 
 export function Hero() {
   return (
@@ -31,7 +31,7 @@ export function Hero() {
 
         <div className="hero-plates">
           <span className="plate-side hero-anim d7" aria-hidden="true">
-            Arsip 2026 · Dua karya
+            Arsip 2026 · Tiga karya
           </span>
 
           <figure className="plate plate-a hero-anim d5">
@@ -70,6 +70,25 @@ export function Hero() {
                 <strong>{plateSecondary.plate}</strong> · {plateSecondary.title}
               </span>
               <span className="plate-cap-note">{plateSecondary.caption}</span>
+            </figcaption>
+          </figure>
+
+          <figure className="plate plate-c hero-anim">
+            <div className="plate-media">
+              <Image
+                src={plateTertiary.src}
+                alt={plateTertiary.alt}
+                width={plateTertiary.width}
+                height={plateTertiary.height}
+                sizes="(min-width: 1100px) 240px, (min-width: 900px) 22vw, 44vw"
+                loading="eager"
+              />
+            </div>
+            <figcaption className="plate-cap">
+              <span>
+                <strong>{plateTertiary.plate}</strong> · {plateTertiary.title}
+              </span>
+              <span className="plate-cap-note">{plateTertiary.caption}</span>
             </figcaption>
           </figure>
         </div>

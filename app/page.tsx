@@ -1,4 +1,5 @@
 import { AboutSection } from "@/components/about-section";
+import { ArTesterSection } from "@/components/artester-section";
 import { Hero } from "@/components/hero";
 import { HistoArSection } from "@/components/histoar-section";
 import { HisToSkySection } from "@/components/histosky-section";
@@ -19,6 +20,7 @@ const jsonLd = {
     "Fullstack development",
     "Media pembelajaran sejarah",
     "Augmented reality",
+    "Virtual tour 360°",
     "Learning management system",
     "Penelitian tindakan kelas",
   ],
@@ -38,6 +40,7 @@ export default function HomePage() {
         <IndexSection />
         <HistoArSection />
         <HisToSkySection />
+        <ArTesterSection />
         <AboutSection />
       </main>
 
