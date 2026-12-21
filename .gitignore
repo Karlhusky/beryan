@@ -1,0 +1,25 @@
+# dependencies
+node_modules/
+
+# next.js
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# environment & secrets — jangan pernah di-commit
+.env
+.env.*
+!.env.example
+
+# internal / agent-only — tidak ikut repo publik
+AUDIT.md
+AGENTS.md
+.claude/
+.opencode/
+skills-lock.json
+.tmp-shots/
+
+# os / editor
+.DS_Store
+Thumbs.db
