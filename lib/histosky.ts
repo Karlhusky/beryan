@@ -21,8 +21,8 @@ export const histosky = {
   number: "02",
   name: "HisToSky",
   kicker: "Ekshibit 02 / 02 · LMS",
-  lede: "LMS yang mengubah delapan tahap CIRC menjadi alur kelas yang jelas, dari kelompok belajar sampai penghargaan.",
-  body: "Dikerjakan individu sebagai proyek skripsi dan media pembelajaran. Guru menyiapkan materi, kelompok, pretest–posttest, dan rekap nilai; siswa membaca, berdiskusi, menulis tanggapan, lalu melihat refleksinya. Tiga siklus penelitian tindakan kelas menjadi kerangka kontennya.",
+  lede: "Platform pembelajaran sejarah yang menerjemahkan model CIRC menjadi alur digital bagi guru dan siswa.",
+  body: "HisToSky dikembangkan secara mandiri sebagai proyek skripsi untuk mendukung pembelajaran sejarah dengan model CIRC. Guru dapat mengelola materi, kelompok, tes, dan rekap nilai, sementara siswa mengikuti proses membaca, berdiskusi, menulis, hingga mempresentasikan hasil. Alur ini diterapkan dalam tiga siklus penelitian tindakan kelas.",
   year: "2026",
   status: "Proyek skripsi",
   meta: [
