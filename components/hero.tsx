@@ -15,6 +15,8 @@ export function Hero() {
             {site.hero.titleLead} <em>{site.hero.titleAccent}</em>
           </h1>
 
+          <p className="hero-role hero-anim d3">{site.hero.role}</p>
+
           <p className="hero-lede hero-anim d3">{site.hero.lede}</p>
 
           <div className="hero-actions hero-anim d4">

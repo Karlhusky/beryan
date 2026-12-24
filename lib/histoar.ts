@@ -37,7 +37,7 @@ export const histoar = {
     { label: "Tahun", value: "2026" },
     { label: "Status", value: "Live" },
     { label: "Peran", value: "Pengembang" },
-    { label: "Kolaborasi", value: "Prof. Wawan" },
+    { label: "Kolaborasi", value: "Prof. Dr. Wawan Darmawan, S.Pd., M.Hum." },
   ] satisfies MetaItem[],
   features: [
     {

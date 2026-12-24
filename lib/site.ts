@@ -22,7 +22,7 @@ export const site = {
   },
   year: 2026,
   description:
-    "Portofolio R. Beryan Sya'banna: HistoAR (WebAR prasejarah Indonesia bersama Prof. Wawan), HisToSky (LMS CIRC untuk skripsi), dan AR x VR Sejarah Indonesia (AR & tur 360° objek sejarah, Tim IT Pendidikan Sejarah 22 UPI).",
+    "Portofolio R. Beryan Sya'banna: HistoAR (WebAR prasejarah Indonesia bersama Prof. Dr. Wawan Darmawan, S.Pd., M.Hum.), HisToSky (LMS CIRC untuk skripsi), dan AR x VR Sejarah Indonesia (AR & tur 360° objek sejarah, Tim IT Pendidikan Sejarah 22 UPI).",
   nav: [
     { label: "HistoAR", href: "#histoar" },
     { label: "HisToSky", href: "#histosky" },
@@ -33,6 +33,7 @@ export const site = {
     eyebrow: "Portofolio 2026",
     titleLead: "Tiga cara membawa sejarah",
     titleAccent: "keluar dari buku.",
+    role: "Pendidikan Sejarah UPI, lulus Februari 2027. Membangun media pembelajaran sejarah interaktif.",
     lede: "HistoAR menghadirkan prasejarah Indonesia lewat augmented reality. HisToSky menata pembelajaran CIRC menjadi sistem untuk guru dan siswa. AR x VR Sejarah Indonesia membawa sepuluh objek purba ke kamera dan tur 360° candi. Tiga karya, satu benang: sejarah yang tidak berhenti di halaman.",
     primaryCta: { label: "Jelajahi karya", href: "#histoar" },
     secondaryCta: { label: "Kunjungi HistoAR", href: "https://histoar.com" },
@@ -70,7 +71,7 @@ export const site = {
     {
       title: "Pendidikan",
       items: [
-        "Pendidikan Sejarah, FPIPS, Universitas Pendidikan Indonesia (2022–2026)",
+        "Pendidikan Sejarah, FPIPS, Universitas Pendidikan Indonesia (2022–Februari 2027)",
         "SMAN 1 Ciawi Tasikmalaya (lulus 2022)",
       ],
     },
@@ -105,7 +106,7 @@ export const site = {
     title: "Sejarah dulu. Teknologi kemudian.",
     paragraphs: [
       "Saya membangun media pembelajaran sejarah.",
-      "HistoAR saya kembangkan bersama Prof. Wawan untuk membawa objek purba ke tangan siswa. HisToSky saya kerjakan sendiri sebagai proyek skripsi dan media pembelajaran: menata cara siswa membaca, berdiskusi, dan menulis lewat alur CIRC. AR x VR Sejarah Indonesia adalah proyek Tim IT Pendidikan Sejarah 22 UPI yang pengerjaan teknisnya saya tangani sendiri. Di ketiganya, pekerjaan saya mencakup riset konten, desain antarmuka, hingga backend dan frontend.",
+      "HistoAR saya kembangkan bersama Prof. Dr. Wawan Darmawan, S.Pd., M.Hum. untuk membawa objek purba ke tangan siswa. HisToSky saya kerjakan sendiri sebagai proyek skripsi dan media pembelajaran: menata cara siswa membaca, berdiskusi, dan menulis lewat alur CIRC. AR x VR Sejarah Indonesia adalah proyek Tim IT Pendidikan Sejarah 22 UPI yang pengerjaan teknisnya saya tangani sendiri. Di ketiganya, pekerjaan saya mencakup riset konten, desain antarmuka, hingga backend dan frontend.",
     ],
     facts: [
       { label: "Fokus", value: "Media pembelajaran sejarah" },
