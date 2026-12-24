@@ -94,16 +94,6 @@ export function Hero() {
         </div>
       </div>
 
-      <div className="container">
-        <ul className="facts hero-anim d7" aria-label="Ringkasan karya">
-          {site.hero.facts.map((fact) => (
-            <li className="fact" key={fact.label}>
-              <strong>{fact.value}</strong>
-              <span>{fact.label}</span>
-            </li>
-          ))}
-        </ul>
-      </div>
     </section>
   );
 }

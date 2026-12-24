@@ -3,7 +3,6 @@ import { ArTesterSection } from "@/components/artester-section";
 import { Hero } from "@/components/hero";
 import { HistoArSection } from "@/components/histoar-section";
 import { HisToSkySection } from "@/components/histosky-section";
-import { IndexSection } from "@/components/index-section";
 import { RevealObserver } from "@/components/reveal-observer";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
@@ -17,7 +16,6 @@ const jsonLd = {
   email: site.contact.email,
   description: site.description,
   knowsAbout: [
-    "Fullstack development",
     "Media pembelajaran sejarah",
     "Augmented reality",
     "Virtual tour 360°",
@@ -37,7 +35,6 @@ export default function HomePage() {
 
       <main id="konten">
         <Hero />
-        <IndexSection />
         <HistoArSection />
         <HisToSkySection />
         <ArTesterSection />

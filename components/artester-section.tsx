@@ -49,7 +49,7 @@ export function ArTesterSection() {
 
         <div className="sub-label" data-reveal>
           <span className="mono">Kemampuan kunci</span>
-          <span className="mono">01 — 04</span>
+          <span className="mono">01 — 03</span>
         </div>
 
         <ul className="feature-grid">
@@ -142,36 +142,6 @@ export function ArTesterSection() {
             <p className="phone-label mono">Tampilan ponsel · 390 px</p>
           </aside>
         </div>
-
-        <div className="sub-label" data-reveal>
-          <span className="mono">Koleksi marker</span>
-          <span className="mono">Barcode 0 — 9</span>
-        </div>
-
-        <ol className="marker-ledger" data-reveal>
-          {artester.collection.map((item) => (
-            <li className="marker-item" key={item.barcode}>
-              <span className="marker-barcode mono">
-                <span className="sr-only">Barcode </span>
-                {item.barcode}
-              </span>
-              <div className="marker-main">
-                <h3>{item.name}</h3>
-                <p className="marker-era">{item.era}</p>
-              </div>
-              <span className="marker-kind mono">{item.kind}</span>
-            </li>
-          ))}
-        </ol>
-
-        <ul className="stat-row" data-reveal>
-          {artester.stats.map((stat) => (
-            <li className="stat" key={stat.label}>
-              <strong>{stat.value}</strong>
-              <span>{stat.label}</span>
-            </li>
-          ))}
-        </ul>
 
         <div className="outro">
           <div className="stack-wrap">

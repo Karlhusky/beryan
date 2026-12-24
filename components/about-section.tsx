@@ -1,5 +1,5 @@
 import { site } from "@/lib/site";
-import { revealDelay } from "@/lib/utils";
+import { asset, revealDelay } from "@/lib/utils";
 
 function CatalogStamp() {
   return (
@@ -45,6 +45,7 @@ export function AboutSection() {
               <span className="mono">Kartu katalog</span>
               <span className="mono">RB · 2026</span>
             </div>
+            <img className="catalog-photo" src={asset("/images/foto.webp")} alt={`Foto ${site.name}`} width={422} height={422} />
             <p className="catalog-name">
               R. Beryan
               <br />
@@ -59,6 +60,22 @@ export function AboutSection() {
                   <dd>{fact.value}</dd>
                 </div>
               ))}
+              <div>
+                <dt className="mono">GitHub</dt>
+                <dd>
+                  <a className="catalog-link" href={site.contact.github} target="_blank" rel="noreferrer">
+                    Karlhusky
+                  </a>
+                </dd>
+              </div>
+              <div>
+                <dt className="mono">LinkedIn</dt>
+                <dd>
+                  <a className="catalog-link" href={site.contact.linkedin} target="_blank" rel="noreferrer">
+                    R. Beryan Sya&apos;banna
+                  </a>
+                </dd>
+              </div>
               <div>
                 <dt className="mono">Kontak</dt>
                 <dd>
@@ -76,17 +93,18 @@ export function AboutSection() {
             <p className="about-lead">{lead}</p>
             <p className="about-copy">{body}</p>
 
-            <ol className="principles">
-              {site.about.principles.map((item) => (
-                <li key={item.number}>
-                  <span className="principle-num mono">{item.number}</span>
-                  <div>
-                    <h3>{item.title}</h3>
-                    <p>{item.body}</p>
-                  </div>
-                </li>
+            <div className="resume">
+              {site.resume.map((group) => (
+                <div key={group.title}>
+                  <h3>{group.title}</h3>
+                  <ul>
+                    {group.items.map((item) => (
+                      <li key={item}>{item}</li>
+                    ))}
+                  </ul>
+                </div>
               ))}
-            </ol>
+            </div>
           </div>
         </div>
       </div>

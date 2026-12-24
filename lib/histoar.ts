@@ -36,7 +36,7 @@ export const histoar = {
   meta: [
     { label: "Tahun", value: "2026" },
     { label: "Status", value: "Live" },
-    { label: "Peran", value: "Fullstack developer" },
+    { label: "Peran", value: "Pengembang" },
     { label: "Kolaborasi", value: "Prof. Wawan" },
   ] satisfies MetaItem[],
   features: [
@@ -58,12 +58,6 @@ export const histoar = {
       title: "Narasi & kuis",
       body: "Setiap objek punya audio dan teks; kuis per materi menutup alur belajar.",
     },
-    {
-      index: "04",
-      icon: "spark",
-      title: "HistoAI",
-      body: "Pemandu AI yang menjawab dari konten HistoAR, bukan dari internet.",
-    },
   ] satisfies Feature[],
   gallery: [
     {
@@ -75,28 +69,12 @@ export const histoar = {
       location: "histoar.com",
     },
     {
-      id: "pengalaman",
-      tab: "Pengalaman",
-      src: asset("/images/histoar/pengalaman.webp"),
-      alt: "Bagian pengalaman belajar HistoAR: model 3D di ruangan sendiri dan pembelajaran berlapis.",
-      caption: "Tiga cara belajar: model 3D di ruangan sendiri, materi berlapis, dan narasi audio.",
-      location: "histoar.com/#experience",
-    },
-    {
       id: "materi",
       tab: "Materi",
       src: asset("/images/histoar/materi.webp"),
       alt: "Halaman katalog materi HistoAR berisi kartu-kartu materi yang tersusun seperti lapisan tanah.",
       caption: "Katalog materi dibaca sebagai peta lapisan: praaksara, periodisasi, lalu kehidupan purba.",
       location: "histoar.com/materi",
-    },
-    {
-      id: "kuis",
-      tab: "Kuis",
-      src: asset("/images/histoar/kuis.webp"),
-      alt: "Bagian kuis akhir HistoAR: satu kuis berisi 10 soal yang mencakup semua bab.",
-      caption: "Satu kuis akhir berisi 10 soal yang mencakup seluruh materi.",
-      location: "histoar.com/quiz",
     },
     {
       id: "histoai",

@@ -18,6 +18,14 @@ export function SiteFooter() {
               {site.contact.email}
               <Icon name="mail" size={17} />
             </a>
+            <a className="footer-top-link" href={site.contact.linkedin} target="_blank" rel="noreferrer">
+              LinkedIn
+              <Icon name="arrow-up-right" size={16} />
+            </a>
+            <a className="footer-top-link" href={site.contact.github} target="_blank" rel="noreferrer">
+              GitHub
+              <Icon name="arrow-up-right" size={16} />
+            </a>
             <a
               className="footer-top-link"
               href="https://histoar.com"

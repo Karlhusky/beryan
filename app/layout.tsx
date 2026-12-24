@@ -27,7 +27,7 @@ const mono = IBM_Plex_Mono({
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
 const ogImage = new URL(asset("/og.png"), siteUrl).toString();
 
-const title = `${site.name} — Fullstack developer & media pembelajaran sejarah`;
+const title = `${site.name} — Portofolio media pembelajaran sejarah`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -40,7 +40,6 @@ export const metadata: Metadata = {
   creator: site.name,
   keywords: [
     "portofolio",
-    "fullstack developer",
     "media pembelajaran sejarah",
     "HistoAR",
     "HisToSky",

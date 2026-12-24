@@ -39,7 +39,7 @@ export const artester = {
   titleRest: "VR",
   subtitle: "Sejarah Indonesia",
   lede: "Sepuluh objek sejarah Indonesia yang muncul dari marker cetak, bisa diputar dalam 3D, dan ditelusuri lewat tur 360° candi.",
-  body: "Aplikasi web tanpa install: siswa memindai barcode marker 0–9 lewat kamera ponsel, lalu objek seperti Prasasti Ciaruteun, Homo Erectus, hingga Candi Borobudur muncul di hadapan mereka. Marker 8–9 membuka tur 360° Borobudur dan Prambanan. Dikerjakan dalam Tim IT Pendidikan Sejarah 22 UPI dengan seluruh pengerjaan saya tangani sendiri, dari konten dan aset sampai AR, VR, dan antarmukanya.",
+  body: "Aplikasi web tanpa install: siswa memindai barcode marker 0–9 lewat kamera ponsel, lalu objek seperti Prasasti Ciaruteun, Homo Erectus, hingga Candi Borobudur muncul di hadapan mereka. Marker 8–9 membuka tur 360° Borobudur dan Prambanan. Proyek Tim IT Pendidikan Sejarah 22 UPI; pengerjaan teknisnya, dari konten dan aset sampai AR, VR, dan antarmuka, saya tangani sendiri.",
   year: "2025",
   status: "Live",
   url: "https://ar-tester.vercel.app",
@@ -49,7 +49,7 @@ export const artester = {
   meta: [
     { label: "Tahun", value: "2025" },
     { label: "Status", value: "Live" },
-    { label: "Peran", value: "Fullstack developer" },
+    { label: "Peran", value: "Pengembang" },
     { label: "Tim", value: "Tim IT Pendidikan Sejarah 22, UPI" },
   ] satisfies MetaItem[],
   features: [
@@ -71,12 +71,6 @@ export const artester = {
       title: "Model 3D",
       body: "Delapan objek punya model GLB yang bisa diputar, di-zoom, dan dipan di 3D Viewer, lengkap dengan mode kualitas rendah.",
     },
-    {
-      index: "04",
-      icon: "compass",
-      title: "Tur 360°",
-      body: "Borobudur dan Prambanan dijelajahi langsung dari browser: tujuh titik pandang, dari stupa utama sampai halaman candi.",
-    },
   ] satisfies ArTesterFeature[],
   gallery: [
     {
@@ -94,30 +88,6 @@ export const artester = {
       alt: "Daftar Objek Sejarah di AR x VR Sejarah Indonesia: sepuluh kartu objek dengan barcode 0 sampai 9.",
       caption: "Sepuluh objek dalam satu katalog: artefak, fosil, bangunan megalitik, dan dua candi, masing-masing dengan barcode marker.",
       location: "ar-tester.vercel.app/#objek",
-    },
-    {
-      id: "ar",
-      tab: "AR Viewer",
-      src: asset("/images/artester/ar-viewer.webp"),
-      alt: "AR Viewer menampilkan objek Homo Erectus di atas marker barcode beserta kartu informasi dan tombol lihat model 3D.",
-      caption: "Kamera membaca marker, objek Homo Erectus muncul di hadapan pengguna, dan kartu informasi menjelaskan periodenya.",
-      location: "ar-tester.vercel.app/ar-viewer.html",
-    },
-    {
-      id: "model",
-      tab: "3D Viewer",
-      src: asset("/images/artester/viewer-3d.webp"),
-      alt: "3D Viewer menampilkan model Prasasti Ciaruteun dengan panel detail periode, lokasi, aksara, dan bahasa.",
-      caption: "Mode 3D mandiri: model dapat diputar, di-zoom, dan dipan, dengan panel detail di sampingnya.",
-      location: "ar-tester.vercel.app/3d-viewer.html",
-    },
-    {
-      id: "borobudur",
-      tab: "Borobudur",
-      src: asset("/images/artester/tour-borobudur.webp"),
-      alt: "Tur 360° Candi Borobudur menampilkan stupa berlubang dengan langit senja.",
-      caption: "Tur 360° Borobudur membawa pengunjung berdiri di antara stupa, dari tiga titik pandang.",
-      location: "ar-tester.vercel.app/virtual-tour.html?temple=borobudur",
     },
     {
       id: "prambanan",

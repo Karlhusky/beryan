@@ -48,7 +48,7 @@ export function HistoArSection() {
 
         <div className="sub-label" data-reveal>
           <span className="mono">Kemampuan kunci</span>
-          <span className="mono">01 — 04</span>
+          <span className="mono">01 — 03</span>
         </div>
 
         <ul className="feature-grid">
@@ -68,7 +68,7 @@ export function HistoArSection() {
 
         <div className="sub-label" data-reveal>
           <span className="mono">Antarmuka live</span>
-          <span className="mono">05 tangkapan layar</span>
+          <span className="mono">03 tangkapan layar</span>
         </div>
 
         <div className="showcase" data-reveal>
