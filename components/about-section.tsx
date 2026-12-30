@@ -64,7 +64,7 @@ export function AboutSection() {
                 <dt className="mono">GitHub</dt>
                 <dd>
                   <a className="catalog-link" href={site.contact.github} target="_blank" rel="noreferrer">
-                    Karlhusky
+                    bbull044-ops
                   </a>
                 </dd>
               </div>
