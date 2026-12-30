@@ -4,6 +4,8 @@ export const histosky = {
   id: "histosky",
   number: "02",
   name: "HisToSky",
+  url: "https://his-to-skyv2.vercel.app/",
+  urlLabel: "Buka LMS HisToSky",
   kicker: "Ekshibit 02 / 03 · LMS",
   lede: "LMS yang mengubah delapan tahap CIRC menjadi alur kelas yang jelas, dari kelompok belajar sampai penghargaan.",
   body: "Dikerjakan individu sebagai proyek skripsi dan media pembelajaran. Guru menyiapkan materi, kelompok, pretest–posttest, dan rekap nilai; siswa membaca, berdiskusi, menulis tanggapan, lalu melihat refleksinya. Tiga siklus penelitian tindakan kelas menjadi kerangka kontennya.",
