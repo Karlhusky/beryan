@@ -27,7 +27,7 @@ const mono = IBM_Plex_Mono({
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
 const ogImage = new URL(asset("/og.png"), siteUrl).toString();
 
-const title = `${site.name} — Portofolio media pembelajaran sejarah`;
+const title = `${site.name} — Portofolio Pengembang Media Pembelajaran`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -40,7 +40,10 @@ export const metadata: Metadata = {
   creator: site.name,
   keywords: [
     "portofolio",
-    "media pembelajaran sejarah",
+    "media pembelajaran",
+    "learning media development",
+    "instructional design",
+    "interactive learning",
     "HistoAR",
     "HisToSky",
     "AR x VR Sejarah Indonesia",
@@ -61,7 +64,7 @@ export const metadata: Metadata = {
         url: ogImage,
         width: 1200,
         height: 630,
-        alt: `Portofolio ${site.name}: HistoAR, HisToSky, dan AR x VR Sejarah Indonesia`,
+        alt: `Portofolio ${site.name}: pengembangan media pembelajaran digital`,
       },
     ],
   },
