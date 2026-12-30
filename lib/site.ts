@@ -117,8 +117,8 @@ export const site = {
     ],
   },
   footer: {
-    title: "Sejarah yang baik selalu mengundang pertanyaan.",
-    lede: "Terima kasih sudah melihat tiga karya ini. Untuk diskusi, kolaborasi, atau pertanyaan, silakan kirim email.",
+    title: "Pengalaman belajar yang baik dimulai dari rasa ingin tahu.",
+    lede: "Terima kasih sudah melihat portofolio ini. Untuk diskusi, kolaborasi, atau pengembangan media pembelajaran, silakan kirim email.",
     credit: "© 2026 R. Beryan Sya'banna. Dibangun dengan Next.js, TypeScript, dan sedikit obsesi pada detail.",
     note: "Tangkapan layar HisToSky berasal dari dokumentasi penelitian; nama siswa tidak ditampilkan.",
   },
