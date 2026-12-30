@@ -17,7 +17,7 @@ export const site = {
   role: "Pengembang Media Pembelajaran",
   contact: {
     email: "bbull044@gmail.com",
-    github: "https://github.com/Karlhusky",
+    github: "https://github.com/bbull044-ops",
     linkedin: "https://www.linkedin.com/in/r-beryan-sya-banna-511005206/",
   },
   year: 2026,
