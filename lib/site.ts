@@ -14,7 +14,7 @@ export const site = {
   name: "R. Beryan Sya'banna",
   shortName: "Beryan",
   initials: "RB",
-  role: "Media pembelajaran sejarah",
+  role: "Pengembang Media Pembelajaran",
   contact: {
     email: "bbull044@gmail.com",
     github: "https://github.com/Karlhusky",
@@ -22,7 +22,7 @@ export const site = {
   },
   year: 2026,
   description:
-    "Portofolio R. Beryan Sya'banna: HistoAR (WebAR prasejarah Indonesia bersama Prof. Dr. Wawan Darmawan, S.Pd., M.Hum.), HisToSky (LMS CIRC untuk skripsi), dan AR x VR Sejarah Indonesia (AR & tur 360° objek sejarah, Tim IT Pendidikan Sejarah 22 UPI).",
+    "Portofolio R. Beryan Sya'banna, pengembang media pembelajaran digital yang memadukan teknologi web, desain interaktif, multimedia, learning management system, augmented reality, dan virtual reality. Menampilkan studi kasus HistoAR, HisToSky, dan AR x VR Sejarah Indonesia.",
   nav: [
     { label: "HistoAR", href: "#histoar" },
     { label: "HisToSky", href: "#histosky" },
@@ -31,10 +31,10 @@ export const site = {
   ] satisfies NavLink[],
   hero: {
     eyebrow: "Portofolio 2026",
-    titleLead: "Tiga cara membawa sejarah",
-    titleAccent: "keluar dari buku.",
-    role: "Pendidikan Sejarah UPI, lulus Februari 2027. Membangun media pembelajaran sejarah interaktif.",
-    lede: "HistoAR menghadirkan prasejarah Indonesia lewat augmented reality. HisToSky menata pembelajaran CIRC menjadi sistem untuk guru dan siswa. AR x VR Sejarah Indonesia membawa sepuluh objek purba ke kamera dan tur 360° candi. Tiga karya, satu benang: sejarah yang tidak berhenti di halaman.",
+    titleLead: "Merancang pengalaman",
+    titleAccent: "belajar yang lebih baik.",
+    role: "Pengembang Media Pembelajaran · Web Development · Interactive Learning Experience",
+    lede: "Saya merancang dan mengembangkan media pembelajaran digital yang menggabungkan teknologi web, desain antarmuka, multimedia, serta pengalaman interaktif. Karya yang ditampilkan berangkat dari proyek pendidikan dan menjadi bukti proses mengubah kebutuhan belajar menjadi produk digital yang dapat digunakan.",
     primaryCta: { label: "Jelajahi karya", href: "#histoar" },
     secondaryCta: { label: "Kunjungi HistoAR", href: "https://histoar.com" },
     plates: [
@@ -94,8 +94,9 @@ export const site = {
     {
       title: "Keahlian",
       items: [
-        "Media pembelajaran sejarah",
-        "Riset konten sejarah",
+        "Pengembangan media pembelajaran digital",
+        "Desain pengalaman belajar dan UI/UX",
+        "Riset dan pengembangan konten edukasi",
         "Pengembangan web (React, TypeScript, Supabase)",
         "AR dan 3D (A-Frame, MindAR, Blender)",
       ],
@@ -103,15 +104,15 @@ export const site = {
   ],
   about: {
     eyebrow: "Tentang",
-    title: "Sejarah dulu. Teknologi kemudian.",
+    title: "Teknologi untuk pengalaman belajar.",
     paragraphs: [
-      "Saya membangun media pembelajaran sejarah.",
-      "HistoAR saya kembangkan bersama Prof. Dr. Wawan Darmawan, S.Pd., M.Hum. untuk membawa objek purba ke tangan siswa. HisToSky saya kerjakan sendiri sebagai proyek skripsi dan media pembelajaran: menata cara siswa membaca, berdiskusi, dan menulis lewat alur CIRC. AR x VR Sejarah Indonesia adalah proyek Tim IT Pendidikan Sejarah 22 UPI yang pengerjaan teknisnya saya tangani sendiri. Di ketiganya, pekerjaan saya mencakup riset konten, desain antarmuka, hingga backend dan frontend.",
+      "Saya merancang dan mengembangkan media pembelajaran digital yang membantu proses belajar menjadi lebih interaktif, mudah diakses, dan relevan dengan kebutuhan pengguna.",
+      "Fokus saya adalah proses pengembangan dari hulu ke hilir: memahami kebutuhan belajar, menyusun konsep dan alur materi, merancang antarmuka, lalu membangun pengalaman digitalnya. Saya mengeksplorasi web development, learning management system, multimedia interaktif, augmented reality, dan virtual reality. HistoAR, HisToSky, serta AR x VR Sejarah Indonesia merupakan studi kasus dari pengalaman tersebut di bidang pendidikan sejarah. Ke depan, pendekatan dan kemampuan ini dapat diterapkan pada berbagai bidang pembelajaran.",
     ],
     facts: [
-      { label: "Fokus", value: "Media pembelajaran sejarah" },
+      { label: "Fokus", value: "Pengembangan media pembelajaran" },
       { label: "Karya", value: "HistoAR, HisToSky & AR x VR" },
-      { label: "Konteks", value: "Riset pendidikan sejarah" },
+      { label: "Pendekatan", value: "Teknologi & desain interaktif" },
       { label: "Tahun", value: "2026" },
     ],
   },
