@@ -76,10 +76,15 @@ export const site = {
       ],
     },
     {
+      title: "Pengalaman kerja",
+      items: [
+        "PT Exa Mitra Solusi — Staff, Sales (Februari 2025–Agustus 2025; terakhir aktif bermitra 1 Agustus 2025)",
+      ],
+    },
+    {
       title: "Organisasi",
       items: [
-        "Ikatan Mahasiswa Tasik (IMT) UPI (2023–2024)",
-        "Ikatan Remaja Masjid (IREMA) (2020–2025)",
+        "Himpunan Mahasiswa Sejarah (HIMAS) — Staff Bidang 5 (AKPRO) (2023–2024)",
       ],
     },
     {
