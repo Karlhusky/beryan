@@ -1,6 +1,6 @@
 # Portofolio — R. Beryan Sya'banna
 
-Situs portofolio statis milik **R. Beryan Sya'banna** untuk tiga karya: **HistoAR** (WebAR arsip prasejarah Indonesia, live di [histoar.com](https://histoar.com), dikembangkan bersama Prof. Dr. Wawan Darmawan, S.Pd., M.Hum.), **HisToSky** (LMS pembelajaran sejarah dengan model CIRC, proyek individu untuk skripsi), dan **AR x VR Sejarah Indonesia** (AR, 3D viewer, dan tur 360° objek sejarah Indonesia, live di [ar-tester.vercel.app](https://ar-tester.vercel.app), karya Tim IT Pendidikan Sejarah 22 UPI).
+Situs portofolio statis milik **R. Beryan Sya'banna**, pengembang media pembelajaran, yang menampilkan tiga studi kasus: **HistoAR** (WebAR arsip prasejarah Indonesia, live di [histoar.com](https://histoar.com), dikembangkan bersama Prof. Dr. Wawan Darmawan, S.Pd., M.Hum.), **HisToSky** (LMS pembelajaran sejarah dengan model CIRC, proyek individu untuk skripsi), dan **AR x VR Sejarah Indonesia** (AR, 3D viewer, dan tur 360° objek sejarah Indonesia, live di [ar-tester.vercel.app](https://ar-tester.vercel.app), karya Tim IT Pendidikan Sejarah 22 UPI).
 
 Dibangun dengan Next.js 16 (App Router, `output: "export"`), React 19, dan TypeScript strict. Seluruh konten dan tampilan ditulis dalam file `.ts` / `.tsx` + satu `app/globals.css`; tidak ada file HTML statis yang ditulis tangan.
 
@@ -60,18 +60,18 @@ Aset di `public/` selalu dirujuk lewat `asset("/images/...")` agar otomatis mend
 
 Semua teks dan data ada di `lib/`, bukan di dalam komponen:
 
-- `lib/site.ts` — nama, peran, eyebrow, judul, CTA, fakta, kartu katalog, prinsip, footer.
+- `lib/site.ts` — identitas, positioning pengembang media pembelajaran, hero, fakta, kartu katalog, prinsip, footer.
 - `lib/histoar.ts` — kicker, lede, isi, meta (termasuk baris kolaborasi), 4 fitur, 5 item galeri (tab, caption, URL), data ponsel, statistik, stack, catatan.
 - `lib/histosky.ts` — kicker, lede, isi, meta, statistik, stack, 8 tahap CIRC (label + deskripsi), 3 siklus, dan fungsi `stageImage()` yang memetakan siklus/tahap ke `/images/histosky/s{n}-lkd{m}.webp`.
 - `lib/artester.ts` — kicker, lede, isi, meta (Tim IT Pendidikan Sejarah 22, UPI), 4 fitur, 6 item galeri (tab, caption, URL live), koleksi 10 marker (barcode, era, jenis), data ponsel, statistik, stack, tautan live & repo GitHub.
 
-Konten beranda adalah **profil karya (studi kasus)**; perbarui angka, status, atau fitur bila layanan berubah.
+Konten beranda adalah **portofolio pengembangan media pembelajaran dengan studi kasus dari bidang pendidikan sejarah**; perbarui angka, status, atau fitur bila layanan berubah.
 
 ## Catatan konten & publikasi
 
 Informasi berikut sudah dikonfirmasi pemilik situs:
 
-- **Peran:** pengembang. HistoAR dikembangkan bersama **Prof. Dr. Wawan Darmawan, S.Pd., M.Hum.**; HisToSky adalah proyek individu untuk **skripsi** sekaligus media pembelajaran CIRC (LMS). AR x VR Sejarah Indonesia dikreditkan ke **Tim IT Pendidikan Sejarah 22, UPI**, dengan seluruh pengerjaan (konten, aset, AR, VR, antarmuka) ditangani sendiri.
+- **Peran:** pengembang media pembelajaran digital. HistoAR dikembangkan bersama **Prof. Dr. Wawan Darmawan, S.Pd., M.Hum.**; HisToSky adalah proyek individu untuk **skripsi** sekaligus media pembelajaran CIRC (LMS). AR x VR Sejarah Indonesia dikreditkan ke **Tim IT Pendidikan Sejarah 22, UPI**, dengan seluruh pengerjaan (konten, aset, AR, VR, antarmuka) ditangani sendiri.
 - **Kontak:** `bbull044@gmail.com` — tampil di tombol email footer, baris Kontak pada kartu katalog, dan JSON-LD. Diatur lewat `site.contact.email` di `lib/site.ts`.
 - **Angka & status:** HistoAR `Live` (14 materi, 45 model 3D, 72 narasi audio, 10 soal kuis akhir); HisToSky `Proyek skripsi` (3 siklus × 8 tahap CIRC); AR x VR `Live` (10 objek, 10 marker, 8 model 3D, 2 tur 360°).
 - **Izin gambar:** penulis adalah peneliti; tangkapan layar HisToSky boleh ditampilkan. Tetap jangan menambahkan tangkapan layar yang memuat nama atau nilai siswa. Tangkapan layar AR x VR diambil dari situs live `ar-tester.vercel.app`.
