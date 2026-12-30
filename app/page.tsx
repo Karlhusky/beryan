@@ -16,7 +16,10 @@ const jsonLd = {
   email: site.contact.email,
   description: site.description,
   knowsAbout: [
-    "Media pembelajaran sejarah",
+    "Pengembangan media pembelajaran",
+    "Instructional design",
+    "Interactive learning",
+    "Web development",
     "Augmented reality",
     "Virtual tour 360°",
     "Learning management system",
