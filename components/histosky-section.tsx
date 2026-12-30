@@ -60,7 +60,10 @@ export function HisToSkySection() {
               ))}
             </ul>
           </div>
-          <p className="outro-mark mono">Dokumentasi penelitian · 3 siklus</p>
+          <a className="btn btn-live" href={histosky.url} target="_blank" rel="noreferrer">
+            {histosky.urlLabel}
+            <Icon name="arrow-up-right" size={17} />
+          </a>
         </div>
       </div>
     </section>
