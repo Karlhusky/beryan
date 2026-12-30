@@ -14,7 +14,7 @@ function CatalogStamp() {
       <circle cx="100" cy="100" r="55" />
       <text>
         <textPath href="#stamp-path" startOffset="0">
-          Portofolio · Media Pembelajaran Sejarah · 2026 ·
+          Portofolio · Pengembangan Media Pembelajaran · 2026 ·
         </textPath>
       </text>
       <text x="100" y="116" textAnchor="middle" className="stamp-center">
